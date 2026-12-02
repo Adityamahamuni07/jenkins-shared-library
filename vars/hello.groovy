@@ -1,3 +1,4 @@
 def call() {
-    echo 'Hello from Jenkins Shared Library!'
+    echo "Hello Aditya!"
+    echo "Welcome to Jenkins Shared Library"
 }
